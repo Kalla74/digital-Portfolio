@@ -1,4 +1,4 @@
-import "./HomePage.css";
+import "./Homepage.css";
 
 const skills = [
   { icon: "⬛", label: "TypeScript" },
