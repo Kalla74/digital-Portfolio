@@ -4,32 +4,18 @@ const skills = [
   { icon: "⬛", label: "TypeScript" },
   { icon: "🟦", label: "React" },
   { icon: "🟩", label: "Node.js" },
-  { icon: "🟥", label: "Rust" },
+  { icon: "🟥", label: "Java" },
   { icon: "🟪", label: "PostgreSQL" },
-  { icon: "🟨", label: "Three.js" },
+  { icon: "🟨", label: "Python" },
 ];
 
 const projects = [
   {
     id: "01",
-    title: "PIXEL_QUEST",
-    desc: "A retro dungeon crawler built in WebGL. Procedurally generated levels, 200+ item types.",
-    tags: ["WebGL", "TypeScript", "Rust"],
+    title: "study_compass",
+    desc: "a tool that helps to monitor your studying",
+    tags: ["React", "Nodejs", "PostgreSQL"],
     color: "var(--green)",
-  },
-  {
-    id: "02",
-    title: "DATA_FORGE",
-    desc: "Real-time data pipeline visualizer. Processes 1M+ events/sec with live graph rendering.",
-    tags: ["React", "D3", "Kafka"],
-    color: "var(--blue)",
-  },
-  {
-    id: "03",
-    title: "NEON_VAULT",
-    desc: "Encrypted notes app with zero-knowledge architecture. End-to-end encrypted on the client.",
-    tags: ["Node.js", "Crypto", "SQLite"],
-    color: "var(--pink)",
   },
 ];
 
@@ -90,21 +76,15 @@ export default function HomePage() {
         <div className="px-hero-text">
           <p className="px-pre">// HELLO WORLD</p>
           <h1 className="px-heading">
-            <span className="px-name">ALEX</span>
+            <span className="px-name">Kasper</span>
             <br />
-            <span className="px-name dim">MERCER</span>
+            <span className="px-name dim">Notelaers</span>
           </h1>
           <p className="px-subtitle">
             <span className="px-tag green">FULL-STACK DEV</span>
-            <span className="px-tag blue">GAME ARCHITECT</span>
-          </p>
-          <p className="px-bio">
-            I build things that live at the intersection of performance and play.
-            8-bit aesthetics, 64-bit engineering.
           </p>
           <div className="px-btns">
             <a href="#work" className="px-btn primary">▶ VIEW WORK</a>
-            <a href="#contact" className="px-btn ghost">✉ HIRE ME</a>
           </div>
         </div>
 
@@ -115,7 +95,7 @@ export default function HomePage() {
           </div>
           <div className="px-divider" />
           <div className="px-stat">
-            <span className="px-num">6</span>
+            <span className="px-num">3</span>
             <span className="px-label">YRS EXP</span>
           </div>
           <div className="px-divider" />
@@ -174,9 +154,9 @@ export default function HomePage() {
           <p className="px-contact-prompt">
             <span className="blink">█</span> READY PLAYER ONE?
           </p>
-          <p className="px-contact-sub">Drop a message — I respond within 24h.</p>
-          <a href="mailto:alex@mercer.dev" className="px-btn primary large">
-            ✉ alex@mercer.dev
+          <p className="px-contact-sub">Drop a message I respond within 24h.</p>
+          <a href="mailto:kasper.notelaers@gmail.com" className="px-btn primary large">
+            ✉ kasper.notelaers@gmail.com
           </a>
           <div className="px-socials">
             <a href="#">GH</a>
@@ -188,9 +168,8 @@ export default function HomePage() {
 
       {/* FOOTER */}
       <footer className="px-footer">
-        <span>© 2026 ALEX.EXE</span>
+        <span>© 2026 Kasper.EXE</span>
         <span className="blink">▮</span>
-        <span>MADE WITH ❤ + ☕</span>
       </footer>
     </div>
   );
